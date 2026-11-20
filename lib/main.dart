@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 
 import 'store.dart';
+import 'home.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -10,14 +11,14 @@ Future<void> main() async {
     // Inicializar Hive
     await Hive.initFlutter();
 
-    // Abrir las dos cajas de almacenamiento
+    // Abrir las cajas de almacenamiento
     final movements = await Hive.openBox<dynamic>('movements_v1');
 
     final settings = await Hive.openBox<dynamic>('settings_v1');
 
-    // Iniciar la aplicación
+    // Iniciar la aplicación con los datos
     runApp(FinanceApp(store: FinanceStore(movements, settings)));
-  } catch (_) {
+  } catch (e) {
     runApp(
       const MaterialApp(
         home: Scaffold(
@@ -51,8 +52,8 @@ class FinanceApp extends StatelessWidget {
         useMaterial3: true,
       ),
 
-      // Pantalla temporal de la Lección 3
-      home: const Scaffold(body: Center(child: Text('Hive listo'))),
+      // Pantalla principal
+      home: HomePage(store: store),
     );
   }
 }
