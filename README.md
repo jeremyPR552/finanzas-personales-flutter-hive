@@ -79,7 +79,7 @@ Git y un dispositivo Android o emulador configurado.
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/TU_USUARIO/finanzas-personales-flutter-hive.git
+git clone https://github.com/jeremyPR552/finanzas-personales-flutter-hive.git
 ```
 
 ### 2. Entrar a la carpeta del proyecto
