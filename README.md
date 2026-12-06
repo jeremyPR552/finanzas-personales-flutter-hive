@@ -66,8 +66,8 @@ permite utilizar la aplicación sin conexión a internet.
 - Plataforma probada: Android
 - Dispositivo: Emulador Android
 - Versión de Android: Android 17 (API 37)
-- Versión de Flutter: Pendiente de completar
-- Versión de Dart: Pendiente de completar
+- Versión de Flutter: 3.47.5
+- Versión de Dart: 3.13.4
 
 Más información: [Entorno de desarrollo](docs/entorno.md)
 
@@ -282,13 +282,16 @@ Recursos de referencia:
 
 ## Video de presentación
 
-Pendiente de publicar.
+Video de demostración del funcionamiento de Mis Finanzas.
+
+- Duración: 7 minutos y 40 segundos.
+- [Ver video de presentación](https://youtu.be/M-C-U-WHUfA)
 
 ## Versión de entrega
 
-Etiqueta planificada: v1.0.0
-
-Repositorio y enlace de la etiqueta pendientes de publicación.
+- Versión: v1.0.0
+- [Repositorio de GitHub](https://github.com/jeremyPR552/finanzas-personales-flutter-hive)
+- [Etiqueta v1.0.0](https://github.com/jeremyPR552/finanzas-personales-flutter-hive/tree/v1.0.0)
 
 ## Autor
 
