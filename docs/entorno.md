@@ -52,3 +52,23 @@ de desarrollo.
 Una vez instalada la aplicación, se puede utilizar sin
 internet porque los datos se almacenan localmente con Hive.
 ```
+
+## Verificación desde un clon limpio
+
+Se descargó el repositorio de GitHub en una carpeta
+independiente llamada verificacion_finanzas para comprobar
+que el proyecto funciona sin depender de los archivos
+generados en la carpeta original.
+
+Resultados obtenidos:
+
+- git clone: repositorio descargado correctamente.
+- flutter pub get: dependencias instaladas correctamente.
+- flutter analyze: No issues found.
+- flutter test: 13 pruebas aprobadas y 0 fallidas.
+- flutter run: aplicación compilada e instalada correctamente.
+- Emulador: Android 17 (API 37).
+
+Se comprobó que el proyecto publicado en GitHub puede
+descargarse, compilarse y ejecutarse correctamente.
+
